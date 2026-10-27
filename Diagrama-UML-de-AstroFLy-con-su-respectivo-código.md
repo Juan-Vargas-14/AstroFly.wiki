@@ -1,2 +1,3 @@
-<img  src="DiagramaAstroFly" width="1000px" />
 
+
+[diagram.pdf](https://github.com/user-attachments/files/34052241/diagram.pdf)
